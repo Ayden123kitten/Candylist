@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="853" height="1920" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" water="1500" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <sock x="626" y="718" group="0" angle="-90" />
+    <spike4 x="487" y="760" angle="-14" size="4" />
+    <pump x="435" y="732" angle="-53" />
+    <ghost x="511" y="719" bouncer="true" bubble="false" grab="false" radius="50" angle="24" />
+    <spike4 x="317" y="798" angle="-11" size="4" />
+    <spike3 x="640" y="782" angle="148" size="3" />
+    <spike2 x="694" y="700" angle="90" size="2" />
+    <spike2 x="694" y="593" angle="90" size="2" />
+    <spike4 x="609" y="537" angle="0" size="4" />
+    <star x="351" y="665" timeout="-1" />
+    <spike4 x="432" y="536" angle="0" size="4" />
+    <load x="352" y="589" />
+    <ghost x="359" y="754" bouncer="true" bubble="false" grab="false" radius="50" angle="27" />
+    <spike4 x="254" y="535" angle="180" size="4" />
+    <pump x="143" y="660" angle="0" />
+    <bouncer1 x="148" y="730" angle="156" size="1" />
+    <grab x="264" y="684" length="50" wheel="false" gun="false" radius="50" moveLength="0" moveVertical="false" moveOffset="0" spider="true" part="100" hidePath="false" kickable="false" kicked="false" />
+    <tutorialText x="571" y="1743" locale="en" text="Starglow presents..." width="160" />
+    <tutorial06 x="677" locale="en" y="1852" />
+    <hand x="399" y="854" segmentsCount="1" segment1Angle="0" segment1Length="50" segment1Rotatable="true" />
+    <spike4 x="579" y="1061" angle="90" size="4" />
+    <spike1 x="482" y="1673" angle="0" size="1" />
+    <spike4 x="596" y="1703" angle="19" size="4" />
+    <spike1 x="366" y="1671" angle="0" size="1" />
+    <star x="428" y="1536" timeout="-1" />
+    <hand x="144" y="856" segmentsCount="1" segment1Angle="90" segment1Length="75" segment1Rotatable="true" />
+    <hand x="278" y="857" segmentsCount="1" segment1Angle="0" segment1Length="50" segment1Rotatable="true" />
+    <spike1 x="614" y="1302" angle="57" size="1" />
+    <spike1 x="610" y="1358" angle="118" size="1" />
+    <bouncer1 x="112" y="1187" angle="141" size="1" />
+    <load x="159" y="1014" />
+    <grab x="230" y="1089" length="50" wheel="false" gun="false" radius="39" moveLength="0" moveVertical="false" moveOffset="0" spider="false" part="100" hidePath="false" kickable="false" kicked="false" />
+    <pump x="321" y="1010" angle="180" />
+    <spike1 x="825" y="1165" angle="0" size="1" />
+    <spike1 x="629" y="1171" angle="-17" size="1" />
+    <tutorialText x="526" y="1855" locale="en" text="FAITH" width="160" />
+    <tutorialText x="526" y="1833" locale="en" text="LEAP OF" width="160" />
+    <tutorialText x="527" y="1811" locale="en" text="CANDY'S" width="160" />
+    <tutorialText x="523" y="1788" locale="en" text="The" width="160" />
+    <grab x="416" y="1748" length="50" wheel="false" gun="true" radius="-1" moveLength="0" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" kickable="false" kicked="false" />
+    <spike4 x="253" y="1705" angle="-20" size="4" />
+    <spike2 x="515" y="1730" angle="90" size="2" />
+    <spike4 x="289" y="1613" angle="0" size="4" />
+    <spike2 x="371" y="179" angle="-34" size="2" path="-101,26" moveSpeed="100" />
+    <spike2 x="352" y="104" angle="90" size="2" />
+    <electro x="420" y="154" initialDelay="" offTime="2" onTime="2" angle="0" size="5" />
+    <sock x="325" y="307" group="0" angle="0" />
+    <sock x="511" y="302" group="1" angle="180" />
+    <bouncer1 x="351" y="368" angle="0" size="1" />
+    <bouncer1 x="354" y="256" angle="180" size="1" />
+    <spike2 x="460" y="171" angle="25" size="2" path="110,31" moveSpeed="100" />
+    <spike4 x="424" y="61" angle="0" size="4" />
+    <bouncer1 x="483" y="257" angle="180" size="1" />
+    <bouncer1 x="419" y="368" angle="0" size="1" />
+    <bouncer1 x="487" y="367" angle="0" size="1" />
+    <spike4 x="82" y="1738" angle="0" size="4" />
+    <spike4 x="765" y="1737" angle="0" size="4" />
+    <bouncer1 x="59" y="1776" angle="180" size="1" />
+    <candy x="64" y="1824" candyNumber="0" />
+    <bouncer1 x="421" y="258" angle="180" size="1" />
+    <target x="427" y="105" />
+    <pump x="22" y="1826" angle="0" />
+    <spike2 x="332" y="1739" angle="90" size="2" />
+    <spike4 x="516" y="1867" angle="90" size="4" />
+    <spike4 x="254" y="1639" angle="21" size="4" />
+    <spike4 x="82" y="1608" angle="0" size="4" />
+    <pump x="214" y="1764" angle="90" />
+    <spike3 x="262" y="1772" angle="90" size="3" />
+    <bouncer1 x="294" y="1711" angle="180" size="1" />
+    <star x="297" y="1759" timeout="-1" />
+    <pump x="211" y="1828" angle="0" />
+    <spike1 x="133" y="1771" angle="90" size="1" toggled="1" />
+    <spike2 x="133" y="1868" angle="90" size="2" toggled="1" />
+    <spike4 x="593" y="1620" angle="150" size="4" />
+    <spike4 x="760" y="1577" angle="0" size="4" />
+    <pump x="295" y="1654" angle="90" />
+    <spike2 x="559" y="1614" angle="0" size="2" />
+    <spike4 x="243" y="1576" angle="0" size="4" path="308,1" moveSpeed="250" />
+    <spike1 x="133" y="1592" angle="135" size="1" />
+    <spike1 x="625" y="1578" angle="35" size="1" />
+    <grab x="426" y="1420" length="50" wheel="false" gun="false" radius="74" moveLength="0" moveVertical="false" moveOffset="0" spider="true" part="100" hidePath="false" kickable="false" kicked="false" />
+    <pump x="517" y="1315" angle="180" />
+    <load x="290" y="1431" />
+    <bouncer1 x="339" y="1243" angle="-158" size="1" />
+    <pump x="295" y="1332" angle="90" />
+    <bouncer1 x="257" y="1247" angle="155" size="1" />
+    <spike4 x="604" y="1470" angle="90" size="4" />
+    <pump x="299" y="1210" angle="90" />
+    <star x="228" y="1395" timeout="-1" />
+    <bouncer1 x="302" y="1485" angle="-30" size="1" />
+    <hand x="125" y="1440" segmentsCount="1" segment1Angle="0" segment1Length="70" segment1Rotatable="true" />
+    <spike3 x="203" y="1312" angle="108" size="3" />
+    <spike4 x="745" y="1165" angle="0" size="4" />
+    <spike2 x="520" y="100" angle="90" size="2" />
+    <sock x="470" y="100" group="1" angle="180" />
+    <pump x="93" y="1037" angle="0" />
+    <spike2 x="478" y="1104" angle="90" size="2" />
+    <spike1 x="558" y="975" angle="0" size="1" toggled="1" />
+    <spike1 x="498" y="974" angle="0" size="1" toggled="1" />
+    <lantern x="533" y="1103" candyCaptured="false" />
+    <spike4 x="386" y="956" angle="0" size="4" />
+    <spike4 x="206" y="955" angle="0" size="4" />
+    <spike4 x="587" y="880" angle="90" size="4" />
+    <spike1 x="581" y="768" angle="90" size="1" />
+    <electro x="352" y="872" initialDelay="" offTime="2" onTime="2" angle="90" size="5" />
+    <electro x="235" y="878" initialDelay="" offTime="2" onTime="2" angle="90" size="5" />
+    <star x="294" y="915" timeout="-1" />
+    <spike4 x="450" y="1263" angle="0" size="4" />
+    <spike2 x="600" y="1229" angle="90" size="2" />
+    <spike1 x="566" y="1262" angle="0" size="1" />
+    <spike1 x="366" y="1085" angle="90" size="1" />
+    <spike4 x="422" y="1008" angle="-45" size="4" />
+    <spike2 x="480" y="1005" angle="90" size="2" />
+    <lantern x="413" y="1093" candyCaptured="false" />
+    <spike4 x="26" y="955" angle="0" size="4" />
+    <bouncer1 x="513" y="845" angle="-159" size="1" />
+    <transporter x="322" y="988" angle="-90" direction="forward" type="manual" width="50" length="194" />
+    <transporter x="143" y="528" angle="-90" direction="forward" type="manual" width="50" length="161" />
+  </layer>
+</map>
