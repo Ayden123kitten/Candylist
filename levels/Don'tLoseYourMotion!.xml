@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="640" height="480" levelName="Don't lose your Motion!" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" />
+  </layer>
+  <layer name="mainObjects">
+    <target x="60" y="240" />
+    <spike4 x="320" y="180" angle="180" size="4" toggled="false" />
+    <spike4 x="320" y="300" angle="180" size="4" toggled="false" />
+    <grab x="61" y="53" length="30" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="62" y="100" isDriven="false" candyNumber="0" />
+    <spike4 x="115" y="300" angle="180" size="4" toggled="false" />
+    <spike4 x="115" y="180" angle="180" size="4" toggled="false" />
+    <pump x="0" y="150" angle="-45" />
+    <spike1 x="640" y="240" angle="-90" size="1" toggled="false" />
+    <electro x="320" y="85" initialDelay="0.0" offTime="2.0" onTime="2.0" angle="-90" size="5" />
+    <steamTube x="220" y="180" angle="0" />
+    <grab x="280" y="30" length="100" wheel="false" gun="false" radius="55" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <spike1 x="420" y="140" angle="-90" size="1" toggled="false" />
+    <bouncer1 x="369" y="148" size="1" angle="0" />
+    <spike4 x="530" y="300" angle="180" size="4" toggled="false" />
+    <spike4 x="530" y="180" angle="180" size="4" toggled="false" />
+    <spike1 x="0" y="240" angle="-90" size="1" toggled="false" />
+    <sock x="483" y="144" group="0" angle="0" />
+    <spike1 x="460" y="100" angle="0" size="1" toggled="false" />
+    <grab x="527" y="98" length="100" wheel="false" gun="false" radius="10" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <pump x="370" y="60" angle="0" />
+    <pump x="640" y="140" angle="180" />
+    <grab x="530" y="40" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <sock x="640" y="440" group="0" angle="-110" />
+    <spike4 x="530" y="0" angle="180" size="4" toggled="false" />
+    <spike4 x="320" y="0" angle="180" size="4" toggled="false" />
+    <spike4 x="115" y="0" angle="180" size="4" toggled="false" />
+    <spike4 x="530" y="480" angle="180" size="4" toggled="false" />
+    <spike4 x="320" y="480" angle="180" size="4" toggled="false" />
+    <spike4 x="115" y="480" angle="180" size="4" toggled="false" />
+    <gravitySwitch x="380" y="240" />
+    <spike3 x="400" y="410" angle="135" size="3" toggled="false" />
+    <grab x="439" y="433" length="100" wheel="false" gun="false" radius="200" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="400" y="340" />
+    <sock x="580" y="240" group="1" angle="180" />
+    <sock x="28" y="363" group="1" angle="45" />
+    <spike1 x="30" y="410" angle="-135" size="1" toggled="false" />
+    <spike1 x="85" y="355" angle="45" size="1" toggled="false" />
+    <spike3 x="240" y="340" angle="45" size="3" toggled="false" />
+    <bouncer2 x="190" y="400" size="2" angle="180" />
+    <pump x="480" y="340" angle="180" />
+    <pump x="310" y="430" angle="180" />
+    <pump x="480" y="420" angle="180" />
+    <pump x="130" y="460" angle="225" />
+    <spike4 x="200" y="270" angle="0" size="4" toggled="false" />
+    <steamTube x="260" y="300" angle="0" />
+    <spike1 x="140" y="210" angle="0" size="1" toggled="false" />
+    <pauseSwitcher x="260" y="239" />
+    <pump x="580" y="240" angle="180" />
+    <star x="140" y="240" timeout="-1" />
+    <star x="625" y="415" timeout="-1" />
+    <star x="60" y="390" timeout="-1" />
+  </layer>
+</map>
