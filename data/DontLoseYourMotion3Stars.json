@@ -4,8 +4,8 @@
   "verifier": "Fachi",
   "verification": "https://www.youtube.com/watch?v=qjY10Puv688",
   "description": "",
-  "download": "levels/Don'tLoseYourMotion!.xml",
-  "image": "images/Don'tLoseYourMotion!.webp",
+  "download": "levels/DontLoseYourMotion.xml",
+  "image": "images/DontLoseYourMotion.webp",
   "tags": [
 "gravity", "pauseless"
   ],
