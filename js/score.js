@@ -12,9 +12,6 @@ export function score(rank) {
   if (rank > 150) {
     return 0;
   }
-  if (rank > 75) {
-    return 0;
-  }
 
   // Old formula
   /*
