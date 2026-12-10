@@ -1,0 +1,14 @@
+{
+  "name": "Kaizo Welcome",
+  "creators": ["KONDUCKTOR"],
+  "verifier": "QuandisVR",
+  "verification": "https://www.youtube.com/watch?v=_gigXa-dOxQ",
+  "description": "Made for the Community Package mod? The mod isn't out yet, so this can't be confirmed yet.",
+  "download": "levels/Kaizo%20welcome.xml",
+  "image": "images/Kaizo%20welcome.webp",
+  "tags": [
+"short", "pauseless", "gravity", "pumps"
+  ],
+  "records": [
+  ]
+}
